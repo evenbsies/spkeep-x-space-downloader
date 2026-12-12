@@ -4,7 +4,9 @@
 // @name:ko      트위터(X) 스페이스 원클릭 M4A 다운로드 버튼 (spkeep)
 // @name:zh-CN   X (Twitter) Space 一键无损 M4A 下载按钮 (spkeep)
 // @namespace    https://spkeep.com/
-// @version      1.0.0
+// @homepage     https://github.com/evenbsies/spkeep-x-space-downloader
+// @supportURL   https://github.com/evenbsies/spkeep-x-space-downloader
+// @version      1.0.1
 // @description  Adds a clean floating "Save Space M4A" button on X (Twitter) Space pages to download lossless M4A audio via spkeep.com without login.
 // @description:ja X（Twitter）のスペースページに「M4Aで保存」ボタンを追加し、spkeep経由でログイン不要・無劣化保存します。
 // @description:ko 트위터(X) 스페이스 페이지에 원클릭 M4A 저장 버튼을 추가해 spkeep으로 로그인 없이 무손실 다운로드합니다.
